@@ -8,7 +8,6 @@ body {
 
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
   min-height: 100dvh;
 
   background-color: $light-blue-100;
@@ -17,6 +16,10 @@ body {
 .prx-main {
   position: relative;
   display: grid;
+
+  & > * {
+    max-width: 100dvw;
+  }
 }
 
 .prx-tab-content {
