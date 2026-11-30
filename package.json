@@ -1,0 +1,15 @@
+{
+  "name": "shared-styles",
+  "scripts": {
+    "lint": "prettier --check .",
+    "lint:fix": "prettier --write --list-different ."
+  },
+  "devDependencies": {
+    "prettier": "3.5.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PRX/shared-styles.git"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
