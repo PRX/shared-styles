@@ -193,7 +193,7 @@ label[required="true"] {
 
   // manually applied "blank" class (when the placeholder trick won't work).
   // Skip SlimSelect elements; dropdowns use the visible div.ss-main state below.
-  > .form-control-blank:not(:focus):not(.ss-main):not(select[data-controller~="slim-select"]) ~ label {
+  > .form-control-blank:not(:focus):not(.ss-main) ~ label {
     opacity: 1;
     transform: none;
   }

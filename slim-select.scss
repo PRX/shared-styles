@@ -12,6 +12,10 @@
     background-color: $input-disabled-bg;
   }
 
+  .ss-values {
+    padding: 0;
+  }
+
   .ss-values .ss-single {
     margin-left: 0;
   }
@@ -75,6 +79,11 @@
 .ss-content {
   // faster!
   transition-duration: 0.1s;
+
+  // closing dropdowns flicker for some reason
+  &:not(.ss-open) {
+    visibility: hidden;
+  }
 
   &.form-select {
     padding: 0;
