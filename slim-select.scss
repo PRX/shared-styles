@@ -117,10 +117,8 @@ select[multiple] option {
 @include color-mode(dark) {
   .ss-main {
     &.form-select {
-      .ss-deselect svg path,
-      .ss-arrow path {
+      .ss-deselect svg path {
         stroke: $gray-400;
-        visibility: visible;
       }
     }
   }
